@@ -1,0 +1,7 @@
+.venv*/
+.idea/
+__pycache__/
+*.py[cod]
+dm/transferedFiles/**
+!dm/transferedFiles/.gitkeep
+dm/models/analysis.json

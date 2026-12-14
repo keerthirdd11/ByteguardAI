@@ -1,0 +1,47 @@
+================================================================================
+                    BYTEGUARD AI - QUICK SETUP GUIDE
+================================================================================
+
+STEP 1: Create Virtual Environment
+-----------------------------------
+python -m venv .venv
+
+STEP 2: Activate Virtual Environment
+------------------------------------
+PowerShell:  .venv\Scripts\Activate.ps1
+CMD:         .venv\Scripts\activate.bat
+
+STEP 3: Install Dependencies
+-----------------------------
+pip install --upgrade pip
+pip install -r requirements.txt
+
+STEP 4: Select Python Interpreter in VS Code
+--------------------------------------------
+Press Ctrl+Shift+P → Type "Python: Select Interpreter"
+Choose: .venv\Scripts\python.exe
+
+STEP 5: Run Application
+------------------------
+python wsgi.py
+
+Then open: http://localhost:5000
+
+================================================================================
+                            REQUIRED PACKAGES
+================================================================================
+
+✓ flask          - Web framework
+✓ tensorflow     - Deep learning (CRITICAL - was missing!)
+✓ scikit-learn   - Machine learning utilities (CRITICAL - was missing!)
+✓ h5py           - HDF5 file support for models (CRITICAL - was missing!)
+✓ numpy          - Numerical computing
+✓ pandas         - Data processing
+✓ pefile         - PE file parsing
+✓ capstone       - Disassembly engine
+✓ Pillow         - Image processing
+✓ reportlab      - PDF generation
+✓ gunicorn       - Production server (optional)
+
+
+
