@@ -53,7 +53,6 @@ Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser.
 ByteguardAI/
 |-- .gitattributes                 Git LFS rule for the large encoder
 |-- .gitignore                     Ignores local environments and runtime files
-|-- Dockerfile                     Container image configuration
 |-- Procfile                       WSGI process configuration
 |-- QUICK_SETUP.txt                Short setup notes
 |-- README.md                      Project overview and setup guide
